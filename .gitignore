@@ -1,0 +1,90 @@
+# Node.js
+node_modules/
+frontend/dist/
+dist-node/
+.cache/
+.bot-deps-cache/
+
+# Build artifacts
+infrastructure/dist/
+lambda/dist/
+
+# CDK
+cdk.out/
+cdk-out-*/
+cdk-deploy-out/
+
+# IDE and tools
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite config build artifacts
+frontend/vite.config.d.ts
+frontend/vite.config.d.ts.map
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local virtualenvs and scratch
+.venv*/
+.spike-certs/
+.pytest_cache/
+
+# Local scratch dir — not shipped.
+.spike-serve/
+
+# CDK cached context — contains account IDs / AZ lookups; regenerated on deploy.
+cdk.context.json
+
+# Browser recordings — not shipped.
+*.har
+
+# Local editor workspace — not shipped.
+.kiro/
+
+# AWS's Unity WebGL client: never committed or redistributed. It is fetched into
+# your own AWS account at deploy time (or locally by download-unity-build.sh).
+.unity-build/
+# Local agent / debugging scratch — not shipped.
+.agents/
+.pw-debug/
+# Local git worktrees — not shipped.
+.worktrees/
+# Local validation scratch — not shipped.
+validation/
+# Match databases, captures and downloaded match frames — never commit.
+*.duckdb
+*.duckdb.wal
+frames.json
+raw-replies.json
+# Certificates and private keys.
+*.pem
+*.key
+*.p12
+
+# Avatar images are provisioned at deploy time, never committed
+frontend/public/avatars/

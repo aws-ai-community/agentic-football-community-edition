@@ -1,0 +1,14 @@
+# Installed for the Lambda's runtime and architecture (Python 3.12, x86_64,
+# manylinux wheels only): UnityPy's texture decoders contain native code.
+UnityPy==1.25.3
+Pillow==12.3.0
+lz4==4.4.5
+brotli==1.2.0
+texture2ddecoder==1.0.6
+etcpak==0.9.15
+astc-encoder-py==0.1.12
+fmod_toolkit==0.1.3
+pyfmodex==0.7.2
+archspec==0.2.6
+fsspec==2026.9.0
+attrs==26.1.0

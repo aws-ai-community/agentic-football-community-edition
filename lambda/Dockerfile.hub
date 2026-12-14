@@ -1,0 +1,37 @@
+# Game Hub container for Agentic Football Community Edition (Task 8.2 / G2).
+#
+# The hub task now runs the match SIMULATION co-located with the WebSocket
+# server (near-realtime streaming): it drives the engine, calls the agents, and
+# streams each ~50 Hz frame to the Unity client as it is computed (wall-clock
+# paced to game-time). So the image needs the whole engine, not just the hub:
+#   engine/  — physics, lifecycle, tick/agent fan-out, formations (+ data/)
+#   hub/     — the WebSocket choreography, frame encoder, live buffer, server
+#   runner/  — match_record (persist the completed match) + runtime_arn_map
+#
+# Built from the repo's `lambda/` tree (the same source the Lambda functions use)
+# so imports (`from engine import ...`, `from runner.match_record import ...`)
+# resolve identically. Runs as an ON-DEMAND Fargate task, launched per match at
+# match start, self-terminating when the match ends and viewers disconnect
+# ($0 between matches). CloudFront terminates TLS; the task listens plain ws://.
+FROM public.ecr.aws/docker/library/python:3.12-slim
+
+WORKDIR /app
+
+# Engine + hub + runner (match-record/arn-map). Exclude tests/caches to keep the
+# image lean; everything copied is import-compatible with the Lambda layout.
+COPY engine/ /app/engine/
+COPY hub/ /app/hub/
+COPY runner/ /app/runner/
+
+RUN pip install --no-cache-dir \
+      "websockets>=12.0" \
+      "msgpack>=1.0.0" \
+      "boto3>=1.34.0"
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/app \
+    PORT=8765
+
+EXPOSE 8765
+# `python -m hub.server` runs the async serve loop + co-located simulation.
+CMD ["python", "-m", "hub.server"]

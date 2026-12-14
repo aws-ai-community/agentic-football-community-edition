@@ -1,0 +1,334 @@
+{
+  "build_specs": [
+    {
+      "team_key": "balanced",
+      "team_name": "Strands Balanced FC",
+      "style": "balanced",
+      "formation": "1-2-1",
+      "player_idx": 0,
+      "position": "GK",
+      "model_id": "us.amazon.nova-micro-v1:0",
+      "runtime_name": "af_bot_balanced_gk",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-balanced/ai-gk",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "balanced",
+      "team_name": "Strands Balanced FC",
+      "style": "balanced",
+      "formation": "1-2-1",
+      "player_idx": 1,
+      "position": "DEF",
+      "model_id": "us.amazon.nova-lite-v1:0",
+      "runtime_name": "af_bot_balanced_def",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-balanced/ai-def",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "balanced",
+      "team_name": "Strands Balanced FC",
+      "style": "balanced",
+      "formation": "1-2-1",
+      "player_idx": 2,
+      "position": "MID",
+      "model_id": "us.amazon.nova-pro-v1:0",
+      "runtime_name": "af_bot_balanced_mid",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-balanced/ai-mid",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "balanced",
+      "team_name": "Strands Balanced FC",
+      "style": "balanced",
+      "formation": "1-2-1",
+      "player_idx": 3,
+      "position": "FWD1",
+      "model_id": "us.amazon.nova-micro-v1:0",
+      "runtime_name": "af_bot_balanced_fwd1",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-balanced/ai-fwd1",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "balanced",
+      "team_name": "Strands Balanced FC",
+      "style": "balanced",
+      "formation": "1-2-1",
+      "player_idx": 4,
+      "position": "FWD2",
+      "model_id": "us.amazon.nova-lite-v1:0",
+      "runtime_name": "af_bot_balanced_fwd2",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-balanced/ai-fwd2",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "aggressive",
+      "team_name": "Strands Attackers",
+      "style": "aggressive",
+      "formation": "1-1-2",
+      "player_idx": 0,
+      "position": "GK",
+      "model_id": "us.amazon.nova-micro-v1:0",
+      "runtime_name": "af_bot_aggressive_gk",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-aggressive/ai-gk",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "aggressive",
+      "team_name": "Strands Attackers",
+      "style": "aggressive",
+      "formation": "1-1-2",
+      "player_idx": 1,
+      "position": "DEF",
+      "model_id": "us.amazon.nova-lite-v1:0",
+      "runtime_name": "af_bot_aggressive_def",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-aggressive/ai-def",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "aggressive",
+      "team_name": "Strands Attackers",
+      "style": "aggressive",
+      "formation": "1-1-2",
+      "player_idx": 2,
+      "position": "MID",
+      "model_id": "us.amazon.nova-pro-v1:0",
+      "runtime_name": "af_bot_aggressive_mid",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-aggressive/ai-mid",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "aggressive",
+      "team_name": "Strands Attackers",
+      "style": "aggressive",
+      "formation": "1-1-2",
+      "player_idx": 3,
+      "position": "FWD1",
+      "model_id": "us.amazon.nova-micro-v1:0",
+      "runtime_name": "af_bot_aggressive_fwd1",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-aggressive/ai-fwd1",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "aggressive",
+      "team_name": "Strands Attackers",
+      "style": "aggressive",
+      "formation": "1-1-2",
+      "player_idx": 4,
+      "position": "FWD2",
+      "model_id": "us.amazon.nova-lite-v1:0",
+      "runtime_name": "af_bot_aggressive_fwd2",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-aggressive/ai-fwd2",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "defensive",
+      "team_name": "Strands Defenders",
+      "style": "defensive",
+      "formation": "2-1-1",
+      "player_idx": 0,
+      "position": "GK",
+      "model_id": "us.amazon.nova-micro-v1:0",
+      "runtime_name": "af_bot_defensive_gk",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-defensive/ai-gk",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "defensive",
+      "team_name": "Strands Defenders",
+      "style": "defensive",
+      "formation": "2-1-1",
+      "player_idx": 1,
+      "position": "DEF",
+      "model_id": "us.amazon.nova-lite-v1:0",
+      "runtime_name": "af_bot_defensive_def",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-defensive/ai-def",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "defensive",
+      "team_name": "Strands Defenders",
+      "style": "defensive",
+      "formation": "2-1-1",
+      "player_idx": 2,
+      "position": "MID",
+      "model_id": "us.amazon.nova-pro-v1:0",
+      "runtime_name": "af_bot_defensive_mid",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-defensive/ai-mid",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "defensive",
+      "team_name": "Strands Defenders",
+      "style": "defensive",
+      "formation": "2-1-1",
+      "player_idx": 3,
+      "position": "FWD1",
+      "model_id": "us.amazon.nova-micro-v1:0",
+      "runtime_name": "af_bot_defensive_fwd1",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-defensive/ai-fwd1",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    },
+    {
+      "team_key": "defensive",
+      "team_name": "Strands Defenders",
+      "style": "defensive",
+      "formation": "2-1-1",
+      "player_idx": 4,
+      "position": "FWD2",
+      "model_id": "us.amazon.nova-lite-v1:0",
+      "runtime_name": "af_bot_defensive_fwd2",
+      "entrypoint": "src/main.py",
+      "observability_enabled": false,
+      "source_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/ai-team-strands-extremely-defensive/ai-fwd2",
+      "lib_dir_rel": "../../sample-ai-possibilities/agentic-football-sample-agents/lib"
+    }
+  ],
+  "registrations": [
+    {
+      "team_key": "balanced",
+      "name": "Strands Balanced FC",
+      "style": "balanced",
+      "formation": "1-2-1",
+      "is_ai_team": true,
+      "players": [
+        {
+          "player_idx": 0,
+          "position": "GK",
+          "runtime_name": "af_bot_balanced_gk",
+          "model_id": "us.amazon.nova-micro-v1:0"
+        },
+        {
+          "player_idx": 1,
+          "position": "DEF",
+          "runtime_name": "af_bot_balanced_def",
+          "model_id": "us.amazon.nova-lite-v1:0"
+        },
+        {
+          "player_idx": 2,
+          "position": "MID",
+          "runtime_name": "af_bot_balanced_mid",
+          "model_id": "us.amazon.nova-pro-v1:0"
+        },
+        {
+          "player_idx": 3,
+          "position": "FWD1",
+          "runtime_name": "af_bot_balanced_fwd1",
+          "model_id": "us.amazon.nova-micro-v1:0"
+        },
+        {
+          "player_idx": 4,
+          "position": "FWD2",
+          "runtime_name": "af_bot_balanced_fwd2",
+          "model_id": "us.amazon.nova-lite-v1:0"
+        }
+      ]
+    },
+    {
+      "team_key": "aggressive",
+      "name": "Strands Attackers",
+      "style": "aggressive",
+      "formation": "1-1-2",
+      "is_ai_team": true,
+      "players": [
+        {
+          "player_idx": 0,
+          "position": "GK",
+          "runtime_name": "af_bot_aggressive_gk",
+          "model_id": "us.amazon.nova-micro-v1:0"
+        },
+        {
+          "player_idx": 1,
+          "position": "DEF",
+          "runtime_name": "af_bot_aggressive_def",
+          "model_id": "us.amazon.nova-lite-v1:0"
+        },
+        {
+          "player_idx": 2,
+          "position": "MID",
+          "runtime_name": "af_bot_aggressive_mid",
+          "model_id": "us.amazon.nova-pro-v1:0"
+        },
+        {
+          "player_idx": 3,
+          "position": "FWD1",
+          "runtime_name": "af_bot_aggressive_fwd1",
+          "model_id": "us.amazon.nova-micro-v1:0"
+        },
+        {
+          "player_idx": 4,
+          "position": "FWD2",
+          "runtime_name": "af_bot_aggressive_fwd2",
+          "model_id": "us.amazon.nova-lite-v1:0"
+        }
+      ]
+    },
+    {
+      "team_key": "defensive",
+      "name": "Strands Defenders",
+      "style": "defensive",
+      "formation": "2-1-1",
+      "is_ai_team": true,
+      "players": [
+        {
+          "player_idx": 0,
+          "position": "GK",
+          "runtime_name": "af_bot_defensive_gk",
+          "model_id": "us.amazon.nova-micro-v1:0"
+        },
+        {
+          "player_idx": 1,
+          "position": "DEF",
+          "runtime_name": "af_bot_defensive_def",
+          "model_id": "us.amazon.nova-lite-v1:0"
+        },
+        {
+          "player_idx": 2,
+          "position": "MID",
+          "runtime_name": "af_bot_defensive_mid",
+          "model_id": "us.amazon.nova-pro-v1:0"
+        },
+        {
+          "player_idx": 3,
+          "position": "FWD1",
+          "runtime_name": "af_bot_defensive_fwd1",
+          "model_id": "us.amazon.nova-micro-v1:0"
+        },
+        {
+          "player_idx": 4,
+          "position": "FWD2",
+          "runtime_name": "af_bot_defensive_fwd2",
+          "model_id": "us.amazon.nova-lite-v1:0"
+        }
+      ]
+    }
+  ],
+  "count": 15
+}

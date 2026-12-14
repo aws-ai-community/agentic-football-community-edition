@@ -1,0 +1,35 @@
+{
+ "source": "synthetic agent replies (plain JSON, no playerId)",
+ "texts": [
+  {
+   "player_id": 0,
+   "text": "{\"commandType\": \"GK_DISTRIBUTE\", \"parameters\": {\"target_player_id\": 2, \"method\": \"THROW\"}, \"duration\": 0}"
+  },
+  {
+   "player_id": 1,
+   "text": "{\"commandType\": \"SHOOT\", \"parameters\": {\"aim_location\": \"TL\", \"power\": 0.6}, \"duration\": 0}"
+  },
+  {
+   "player_id": 2,
+   "text": "{\"commandType\": \"PASS\", \"parameters\": {\"target_player_id\": 3, \"type\": \"GROUND\"}, \"duration\": 0}"
+  }
+ ],
+ "plain_shape": [
+  {
+   "commandType": "SHOOT",
+   "parameters": {
+    "aim_location": "BR",
+    "power": 0.7
+   },
+   "duration": 0
+  },
+  {
+   "commandType": "GK_DISTRIBUTE",
+   "parameters": {
+    "target_player_id": 3,
+    "method": "THROW"
+   },
+   "duration": 0
+  }
+ ]
+}

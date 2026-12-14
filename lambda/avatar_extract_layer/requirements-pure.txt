@@ -1,0 +1,2 @@
+# Pure Python, published as a source distribution only.
+tpk_ar==0.2.4

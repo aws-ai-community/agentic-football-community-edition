@@ -1,0 +1,39 @@
+/*
+ * Task 10A (Option A) — arcade visual identity applied over the CloudScape shell.
+ *
+ * Maps the extracted identity (afTokens) onto CloudScape's design-token CSS
+ * custom properties so the existing components adopt the retro/arcade look
+ * without a second UI framework. Dark is the default (already the shell's
+ * default). Values are our own — no upstream code.
+ */
+
+:root,
+[data-mode="dark"],
+.awsui-dark-mode {
+  /* backgrounds */
+  --color-background-layout-main-AF: #0d0d0d;
+  --color-background-container-content-AF: #161616;
+
+  /* Dark backgrounds only — headings, accents, and buttons use CloudScape's
+   * own dark-mode tokens so the typography/controls stay consistent. */
+  --color-background-layout-main: #0d0d0d;
+  --color-background-container-content: #161616;
+  --color-background-container-header: #0d0d0d;
+  --color-background-home-header: #0d0d0d;
+}
+
+/*
+ * Typography reverted to CloudScape defaults (2026-09): the pixel "Press Start
+ * 2P" display font on headings/buttons clashed with the CloudScape body text
+ * (some text arcade, some not, looked inconsistent). We keep the dark palette
+ * but let CloudScape own the fonts, heading colours, and button styling so the
+ * UI reads as one coherent design system.
+ */
+body {
+  background: #0d0d0d;
+}
+
+/* HOME / AWAY team accents  — used by the
+ * live match viewer, not general chrome. */
+.af-home { color: #12acec; }
+.af-away { color: #ec4b12; }

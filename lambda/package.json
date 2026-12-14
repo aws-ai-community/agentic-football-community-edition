@@ -1,0 +1,22 @@
+{
+  "name": "lambda",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Agentic Football Community Edition - Lambda functions",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "3.1109.0",
+    "@aws-sdk/client-dynamodb": "3.1131.0",
+    "@aws-sdk/lib-dynamodb": "3.1056.0",
+    "@aws-sdk/client-bedrock-agentcore": "3.1144.0",
+    "@aws-sdk/client-bedrock-agentcore-control": "3.1144.0",
+    "@aws-sdk/client-cloudwatch": "3.1144.0"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "8.10.162",
+    "typescript": "6.0.3"
+  }
+}

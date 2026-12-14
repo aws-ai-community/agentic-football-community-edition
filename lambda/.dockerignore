@@ -1,0 +1,15 @@
+# Keep the Game Hub image (Dockerfile.hub) lean: only engine/ + hub/ + runner/
+# Python sources are needed. Exclude tests, caches, TS Lambda sources, and deps.
+**/__pycache__/
+**/*.pyc
+**/tests/
+*.ts
+**/*.ts
+node_modules/
+**/node_modules/
+**/*.map
+# Other Lambda handlers not used by the hub task (TS ones already excluded;
+# these Python dirs aren't imported by hub.server).
+admin_standings/
+bots/
+narration/

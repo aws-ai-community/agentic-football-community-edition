@@ -14,7 +14,7 @@ What's inside:
 - **Match engine** — a reasonably faithful pitch and game engine, 120s + golden-goal simulation, agent decisions every ~2s (10 AgentCore invocations/tick), the full command set, and
   a stamina model.
 - **Bots** — 15 bundled AgentCore runtimes (3 opponent teams × 5 positions), OTEL off by default.
-- **Web UI** — our own React + CloudScape SPA theme
+- **Web UI** — our own React + CloudScape SPA theme.
 - **Hosting** — S3 + CloudFront SPA with runtime config; single-command CDK deploy + teardown.
 
 > **Status: v0.1.** Deploy + end-to-end steps are in **`docs/DEPLOY.md`**.
